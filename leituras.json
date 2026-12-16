@@ -1,0 +1,237 @@
+[
+{
+"n": 1,
+"data": "2026-11-29",
+"sistolica": 173,
+"diastolica": null,
+"local": "Não informado"
+},
+{
+"n": 2,
+"data": "2026-11-29",
+"sistolica": 162,
+"diastolica": 99,
+"local": "Não informado"
+},
+{
+"n": 3,
+"data": "2026-11-29",
+"sistolica": 140,
+"diastolica": 80,
+"local": "Pulso"
+},
+{
+"n": 4,
+"data": "2026-11-29",
+"sistolica": 130,
+"diastolica": 110,
+"local": "Pulso"
+},
+{
+"n": 5,
+"data": "2026-11-29",
+"sistolica": 150,
+"diastolica": 110,
+"local": "Pulso"
+},
+{
+"n": 6,
+"data": "2026-11-30",
+"sistolica": 130,
+"diastolica": 70,
+"local": "Braço"
+},
+{
+"n": 7,
+"data": "2026-11-30",
+"sistolica": 140,
+"diastolica": 80,
+"local": "Pulso"
+},
+{
+"n": 8,
+"data": "2026-11-30",
+"sistolica": 140,
+"diastolica": 80,
+"local": "Pulso"
+},
+{
+"n": 9,
+"data": "2026-12-01",
+"sistolica": 140,
+"diastolica": 90,
+"local": "Não informado"
+},
+{
+"n": 10,
+"data": "2026-12-02",
+"sistolica": 120,
+"diastolica": 80,
+"local": "Não informado"
+},
+{
+"n": 11,
+"data": "2026-12-03",
+"sistolica": 110,
+"diastolica": 70,
+"local": "Não informado"
+},
+{
+"n": 12,
+"data": "2026-12-03",
+"sistolica": 130,
+"diastolica": 70,
+"local": "Braço"
+},
+{
+"n": 13,
+"data": "2026-12-03",
+"sistolica": 150,
+"diastolica": 80,
+"local": "Pulso"
+},
+{
+"n": 14,
+"data": "2026-12-03",
+"sistolica": 100,
+"diastolica": 70,
+"local": "Pulso"
+},
+{
+"n": 15,
+"data": "2026-12-04",
+"sistolica": 140,
+"diastolica": 70,
+"local": "Pulso"
+},
+{
+"n": 16,
+"data": "2026-12-04",
+"sistolica": 130,
+"diastolica": 80,
+"local": "Braço"
+},
+{
+"n": 17,
+"data": "2026-12-04",
+"sistolica": 130,
+"diastolica": 70,
+"local": "Pulso"
+},
+{
+"n": 18,
+"data": "2026-12-05",
+"sistolica": 130,
+"diastolica": 90,
+"local": "Pulso"
+},
+{
+"n": 19,
+"data": "2026-12-06",
+"sistolica": 160,
+"diastolica": 70,
+"local": "Pulso"
+},
+{
+"n": 20,
+"data": "2026-12-06",
+"sistolica": 120,
+"diastolica": 90,
+"local": "Pulso"
+},
+{
+"n": 21,
+"data": "2026-12-06",
+"sistolica": 120,
+"diastolica": 70,
+"local": "Não informado"
+},
+{
+"n": 22,
+"data": "2026-12-06",
+"sistolica": 130,
+"diastolica": 80,
+"local": "Não informado"
+},
+{
+"n": 23,
+"data": "2026-12-07",
+"sistolica": 120,
+"diastolica": 80,
+"local": "Pulso"
+},
+{
+"n": 24,
+"data": "2026-12-10",
+"sistolica": 120,
+"diastolica": 70,
+"local": "Pulso"
+},
+{
+"n": 25,
+"data": "2026-12-11",
+"sistolica": 110,
+"diastolica": 70,
+"local": "Pulso"
+},
+{
+"n": 26,
+"data": "2026-12-11",
+"sistolica": 110,
+"diastolica": 80,
+"local": "Pulso"
+},
+{
+"n": 27,
+"data": "2026-12-12",
+"sistolica": 130,
+"diastolica": 70,
+"local": "Pulso",
+"obs": "Logo após o banho, agitado"
+},
+{
+"n": 28,
+"data": "2026-12-12",
+"sistolica": 120,
+"diastolica": 70,
+"local": "Pulso"
+},
+{
+"n": 29,
+"data": "2026-12-13",
+"sistolica": 110,
+"diastolica": 70,
+"local": "Pulso"
+},
+{
+"n": 30,
+"data": "2026-12-13",
+"sistolica": 130,
+"diastolica": 60,
+"local": "Pulso",
+"obs": "Logo após o banho"
+},
+{
+"n": 31,
+"data": "2026-12-13",
+"sistolica": 110,
+"diastolica": 70,
+"local": "Pulso",
+"obs": "Repetida após descanso, depois do banho"
+},
+{
+"n": 32,
+"data": "2026-12-14",
+"sistolica": 140,
+"diastolica": 88,
+"local": "Braço",
+"obs": "No trabalho"
+},
+{
+"n": 33,
+"data": "2026-12-15",
+"sistolica": 130,
+"diastolica": 80,
+"local": "Pulso"
+}
+]
